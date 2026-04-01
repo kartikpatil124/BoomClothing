@@ -1,0 +1,902 @@
+[
+  {
+    "id": "1",
+    "name": "Kids Essential Hoodie",
+    "price": 100.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "2",
+    "name": "Vintage Tee",
+    "price": 94.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "outerwear",
+    "gender": "men",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "3",
+    "name": "Tailored Trousers",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "shirts",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "4",
+    "name": "Kids Lightweight Bag",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "5",
+    "name": "Oversized Bag",
+    "price": 147.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "6",
+    "name": "Classic Denim",
+    "price": 128.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "7",
+    "name": "Essential Bag",
+    "price": 148.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "accessories",
+    "gender": "men",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "8",
+    "name": "Tailored Jacket",
+    "price": 160.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "9",
+    "name": "Kids Classic Bag",
+    "price": 87.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "10",
+    "name": "Tailored Knit",
+    "price": 110.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "dresses",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "11",
+    "name": "Modern Jacket",
+    "price": 143.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "pants",
+    "gender": "women",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "12",
+    "name": "Lightweight Jacket",
+    "price": 116.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "hoodies",
+    "gender": "women",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "13",
+    "name": "Kids Heavyweight Sneakers",
+    "price": 125.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "14",
+    "name": "Vintage Bag",
+    "price": 61.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "15",
+    "name": "Kids Oversized Bag",
+    "price": 165.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "16",
+    "name": "Essential Tee",
+    "price": 141.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "pants",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "17",
+    "name": "Kids Tailored Sneakers",
+    "price": 105.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "pants",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "18",
+    "name": "Kids Tailored Sneakers",
+    "price": 133.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "19",
+    "name": "Kids Premium Jacket",
+    "price": 42.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "20",
+    "name": "Kids Heavyweight Tee",
+    "price": 105.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "21",
+    "name": "Minimal Sneakers",
+    "price": 118.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "shirts",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "22",
+    "name": "Classic Bag",
+    "price": 21.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "accessories",
+    "gender": "men",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "23",
+    "name": "Kids Vintage Blouse",
+    "price": 94.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "dresses",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "24",
+    "name": "Minimal Trousers",
+    "price": 102.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "men",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "25",
+    "name": "Kids Vintage Jacket",
+    "price": 128.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "26",
+    "name": "Lightweight Jacket",
+    "price": 113.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "outerwear",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "27",
+    "name": "Kids Classic Trousers",
+    "price": 61.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "28",
+    "name": "Minimal Knit",
+    "price": 85.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "women",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "29",
+    "name": "Kids Essential Blouse",
+    "price": 45.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "30",
+    "name": "Kids Tailored Tee",
+    "price": 134.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "dresses",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "31",
+    "name": "Kids Premium Hoodie",
+    "price": 104.99,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "32",
+    "name": "Premium Knit",
+    "price": 45.99,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "category": "outerwear",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "33",
+    "name": "Vintage Tee",
+    "price": 56.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "outerwear",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "34",
+    "name": "Minimal Bag",
+    "price": 41.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "shoes",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "35",
+    "name": "Kids Tailored Tee",
+    "price": 50.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "36",
+    "name": "Classic Shorts",
+    "price": 156.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "37",
+    "name": "Lightweight Tee",
+    "price": 94.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "dresses",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "38",
+    "name": "Kids Heavyweight Sneakers",
+    "price": 167.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "accessories",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "39",
+    "name": "Classic Jacket",
+    "price": 103.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "40",
+    "name": "Minimal Tee",
+    "price": 151.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "41",
+    "name": "Kids Classic Shorts",
+    "price": 86.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "shoes",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "42",
+    "name": "Kids Heavyweight Bag",
+    "price": 126.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "43",
+    "name": "Classic Denim",
+    "price": 64.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "hoodies",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "44",
+    "name": "Heavyweight Shorts",
+    "price": 131.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "hoodies",
+    "gender": "women",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "45",
+    "name": "Premium Sneakers",
+    "price": 143.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "shirts",
+    "gender": "women",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "46",
+    "name": "Heavyweight Trousers",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "shirts",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "47",
+    "name": "Oversized Blouse",
+    "price": 31.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "outerwear",
+    "gender": "women",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "48",
+    "name": "Oversized Hoodie",
+    "price": 142.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "category": "hoodies",
+    "gender": "women",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "49",
+    "name": "Kids Premium Jacket",
+    "price": 28.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "50",
+    "name": "Heavyweight Jacket",
+    "price": 25.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "category": "shoes",
+    "gender": "women",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "51",
+    "name": "Heavyweight Tee",
+    "price": 23.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "52",
+    "name": "Modern Blouse",
+    "price": 133.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "53",
+    "name": "Tailored Knit",
+    "price": 135.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "accessories",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "54",
+    "name": "Lightweight Tee",
+    "price": 157.99,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "55",
+    "name": "Tailored Shorts",
+    "price": 56.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "pants",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "56",
+    "name": "Kids Tailored Blouse",
+    "price": 111.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "pants",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "57",
+    "name": "Kids Tailored Shorts",
+    "price": 121.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "58",
+    "name": "Essential Knit",
+    "price": 126.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "59",
+    "name": "Kids Minimal Jacket",
+    "price": 165.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "60",
+    "name": "Essential Jacket",
+    "price": 51.99,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "category": "hoodies",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "61",
+    "name": "Kids Minimal Jacket",
+    "price": 144.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "62",
+    "name": "Vintage Jacket",
+    "price": 147.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "men",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "63",
+    "name": "Tailored Bag",
+    "price": 20.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "pants",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "64",
+    "name": "Vintage Shorts",
+    "price": 151.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "pants",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "65",
+    "name": "Premium Shorts",
+    "price": 20.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "men",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "66",
+    "name": "Premium Trousers",
+    "price": 63.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "67",
+    "name": "Minimal Blouse",
+    "price": 55.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "68",
+    "name": "Classic Knit",
+    "price": 81.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "shirts",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "69",
+    "name": "Kids Premium Tee",
+    "price": 146.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "accessories",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "70",
+    "name": "Kids Oversized Sneakers",
+    "price": 42.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "accessories",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "71",
+    "name": "Minimal Hoodie",
+    "price": 65.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "pants",
+    "gender": "men",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "72",
+    "name": "Heavyweight Tee",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "women",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "73",
+    "name": "Lightweight Knit",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "accessories",
+    "gender": "men",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "74",
+    "name": "Tailored Knit",
+    "price": 106.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "shirts",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "75",
+    "name": "Kids Minimal Shorts",
+    "price": 126.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "dresses",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "76",
+    "name": "Vintage Shorts",
+    "price": 70.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "hoodies",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "77",
+    "name": "Modern Bag",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=800&q=80",
+    "category": "dresses",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "78",
+    "name": "Minimal Shorts",
+    "price": 128.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "women",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "79",
+    "name": "Kids Lightweight Bag",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "80",
+    "name": "Classic Blouse",
+    "price": 80.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "outerwear",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "81",
+    "name": "Essential Trousers",
+    "price": 132.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "hoodies",
+    "gender": "men",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "82",
+    "name": "Kids Vintage Bag",
+    "price": 98.99,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "category": "outerwear",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "83",
+    "name": "Kids Vintage Bag",
+    "price": 109.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "84",
+    "name": "Kids Vintage Sneakers",
+    "price": 93.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "85",
+    "name": "Kids Oversized Shorts",
+    "price": 26.99,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "category": "shoes",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "86",
+    "name": "Kids Minimal Denim",
+    "price": 127.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "accessories",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "87",
+    "name": "Heavyweight Jacket",
+    "price": 80.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "shoes",
+    "gender": "men",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "88",
+    "name": "Kids Tailored Denim",
+    "price": 37.99,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "category": "accessories",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "89",
+    "name": "Kids Oversized Tee",
+    "price": 160.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "shoes",
+    "gender": "kids",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "90",
+    "name": "Essential Bag",
+    "price": 112.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "91",
+    "name": "Heavyweight Hoodie",
+    "price": 86.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "hoodies",
+    "gender": "women",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "92",
+    "name": "Kids Vintage Denim",
+    "price": 36.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "hoodies",
+    "gender": "kids",
+    "description": "Timeless design meets contemporary sizing. A must-have. Built to last from top-tier textiles."
+  },
+  {
+    "id": "93",
+    "name": "Oversized Hoodie",
+    "price": 111.99,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "category": "dresses",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "94",
+    "name": "Essential Trousers",
+    "price": 45.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "pants",
+    "gender": "women",
+    "description": "A wardrobe staple designed for ultimate comfort and durability. Built to last from top-tier textiles."
+  },
+  {
+    "id": "95",
+    "name": "Premium Trousers",
+    "price": 153.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "hoodies",
+    "gender": "men",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  },
+  {
+    "id": "96",
+    "name": "Classic Denim",
+    "price": 28.99,
+    "image": "https://images.unsplash.com/photo-1579026288403-49fb21915995?w=800&q=80",
+    "category": "outerwear",
+    "gender": "men",
+    "description": "Crafted with precision from high-quality materials for a modern look. Built to last from top-tier textiles."
+  },
+  {
+    "id": "97",
+    "name": "Kids Premium Knit",
+    "price": 122.99,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+    "category": "shoes",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "98",
+    "name": "Kids Vintage Bag",
+    "price": 147.99,
+    "image": "https://images.unsplash.com/photo-1618331835717-801e976710b2?w=800&q=80",
+    "category": "shirts",
+    "gender": "kids",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "99",
+    "name": "Minimal Trousers",
+    "price": 123.99,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "category": "shirts",
+    "gender": "men",
+    "description": "Soft, breathable, and perfectly fitted for any occasion. Built to last from top-tier textiles."
+  },
+  {
+    "id": "100",
+    "name": "Kids Heavyweight Knit",
+    "price": 112.99,
+    "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800&q=80",
+    "category": "t-shirts",
+    "gender": "kids",
+    "description": "Elevate your daily rotation with this premium, versatile piece. Built to last from top-tier textiles."
+  }
+]
