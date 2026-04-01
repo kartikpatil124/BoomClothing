@@ -64,7 +64,7 @@ const ScrollReveal = () => {
       <div className="w-full md:w-1/2 flex justify-center" ref={imageRef}>
         <div className="relative overflow-hidden group w-full max-w-md">
           <img 
-            src="https://images.unsplash.com/photo-1550614000-4b95d4ba512a?q=80&w=1200&auto=format&fit=crop" 
+            src="https://fastcolors.in/cdn/shop/files/0587-40022OE-BLACK-FRONT.jpg?v=1737204132&width=1101" 
             alt="Premium crafted clothing" 
             className="w-full h-[500px] object-cover rounded-sm shadow-xl transition-transform duration-700 group-hover:scale-105" 
           />
