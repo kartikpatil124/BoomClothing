@@ -21,7 +21,7 @@ const HorizontalScroll = () => {
     let ctx = gsap.context(() => {
       const container = containerRef.current;
       const wrapper = wrapperRef.current;
-      
+
       const scrollWidth = wrapper.scrollWidth - window.innerWidth;
 
       gsap.to(wrapper, {
@@ -50,18 +50,18 @@ const HorizontalScroll = () => {
   return (
     <section ref={containerRef} className="bg-white overflow-hidden py-16 w-full">
       <div className="px-4 md:px-16 mb-8">
-        <h2 className="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Trending 🔥</h2>
+        <h2 className="text-3xl md:text-5xl font-bold uppercase tracking-tighter">Trending</h2>
       </div>
-      <div 
+      <div
         ref={wrapperRef}
         className="flex gap-8 px-4 md:px-16 pb-12 w-max"
       >
         {trendingProducts.map((product) => (
           <div key={product.id} onClick={() => navigate(`/product/${product.id}`)} className="w-[80vw] md:w-[400px] flex-shrink-0 group cursor-pointer">
             <div className="relative overflow-hidden aspect-[3/4] rounded-sm bg-brand-100 mb-4">
-              <img 
-                src={product.image} 
-                alt={product.name} 
+              <img
+                src={product.image}
+                alt={product.name}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
